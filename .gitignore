@@ -1,5 +1,6 @@
 # Jupyter
 .ipynb_checkpoints/
+.idea
 
 # Python
 __pycache__/
